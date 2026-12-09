@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="game-card" aria-labelledby="game-title">
+      <p class="badge">Guess the Secret Number</p>
+      <h1 id="game-title">Number Guessing Game</h1>
+      <p class="instructions">
+        I am thinking of a number between <strong>1</strong> and <strong>100</strong>.
+        Enter your guess below and see if you can find it!
+      </p>
+
+      <div class="game-area">
+        <label class="input-label" for="guess-input">Your guess</label>
+        <div class="input-row">
+          <input
+            type="number"
+            id="guess-input"
+            class="guess-input"
+            min="1"
+            max="100"
+            placeholder="Enter a number (1-100)"
+            autocomplete="off"
+          >
+          <button type="button" id="guess-btn" class="btn btn-primary">Guess</button>
+        </div>
+
+        <p id="message" class="message" aria-live="polite">Good luck! Make your first guess.</p>
+
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-label">Attempts</span>
+            <span id="attempt-count" class="stat-value">0</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Range</span>
+            <span class="stat-value">1 - 100</span>
+          </div>
+        </div>
+
+        <button type="button" id="restart-btn" class="btn btn-secondary">Play Again</button>
+      </div>
+    </section>
+    <p class="footer-note">Built with HTML, CSS &amp; JavaScript</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
